@@ -1,0 +1,8 @@
+Juan Pérez
+git clone <URL-del-repositorio>
+cd <nombre-del-repositorio>
+git checkout -b rama-juan-perez
+Juan Pérez
+git add alumnos.md
+git commit -m "Agregado mi nombre al archivo alumnos.md"
+git push origin rama-juan-perez
